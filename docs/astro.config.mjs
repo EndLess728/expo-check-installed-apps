@@ -28,6 +28,7 @@ export default defineConfig({
           label: 'npm',
           href: 'https://www.npmjs.com/package/expo-check-installed-apps',
         },
+        { icon: 'heart', label: 'Buy me a coffee', href: 'https://www.buymeacoffee.com/mantu.728' },
       ],
       editLink: {
         baseUrl: 'https://github.com/EndLess728/expo-check-installed-apps/edit/main/docs/',
@@ -105,6 +106,7 @@ export default defineConfig({
             { label: 'Config plugin', slug: 'api/config-plugin' },
           ],
         },
+        { label: 'Support the project ☕', slug: 'support' },
       ],
     }),
   ],
